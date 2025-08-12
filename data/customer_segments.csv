@@ -1,0 +1,5 @@
+customer_type,gender,sales,num_purchases,quantity,cluster
+Member,Female,125206.137,356,2079,1
+Member,Male,64488.627,209,1102,0
+Normal,Female,69465.7005,215,1209,2
+Normal,Male,63806.2845,220,1120,0
