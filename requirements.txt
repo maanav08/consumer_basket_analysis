@@ -1,0 +1,21 @@
+# Data manipulation
+pandas==2.1.0
+numpy==1.26.5
+
+# Visualization
+matplotlib==3.8.1
+seaborn==0.12.2
+plotly==5.16.0
+
+# Machine Learning & Clustering
+scikit-learn==1.3.2
+
+# Time-Series Forecasting
+prophet==1.2.3
+
+# Interactive Dashboard
+streamlit==1.26.1
+
+# Optional (for nicer date parsing and utilities)
+python-dateutil==2.9.2
+pytz==2025.7
